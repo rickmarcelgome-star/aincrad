@@ -1,4 +1,4 @@
-*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#121834;color:#ffeecb;font:17px "Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#161a38;color:#ffeecb;font:17px "Segoe UI",system-ui,sans-serif}
 #tela{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;outline:0}#tela.pega{cursor:grabbing}#quadros,#nomes{position:absolute;left:0;top:0}#quadros img{position:absolute;display:block;user-select:none;pointer-events:none}
 #quadros{z-index:0}#nomes{z-index:1}#nomes span[hidden]{display:none}#nomes span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-weight:600;text-shadow:0 0 4px #000,0 0 4px #000,0 1px 2px #000;pointer-events:none}#nomes .portal{color:#9fe4ff;font-size:15px}
 header{position:fixed;left:14px;top:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:#160f18ee;border:1px solid #6d5068;border-radius:8px;padding:8px 14px}header label{display:flex;gap:6px;align-items:center;min-height:40px;cursor:pointer}
